@@ -1,0 +1,157 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #f4f4f4;
+    
+}
+
+
+.coloumn {
+     
+   
+    width: 400px;
+    margin: 20px;
+   
+    
+    
+}
+.box {
+    padding: 20px;
+    
+    border-radius: 5px;
+    background-color: white;
+}
+.boxtitle {
+    font-size: 18px;
+    margin-bottom: 15px;
+
+}
+.thambnailContainer {
+    height: 198px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+.thambnail {
+    width: 100%;
+    margin-top: -35px;
+    
+}
+.performance {
+    margin-top: 20px;
+    opacity: 0.5;
+    
+}
+.stat {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0px;
+    font-size: 15px;
+}
+.CommentContaine {
+    
+    color: #1C5FD4;
+    
+}
+.link {
+    margin: 20px 0px;
+    
+}
+.linkcomment {
+    margin: 20px 0px;
+    
+}
+/*Second line*/
+.secondimage {
+    width: 100%;
+    margin-bottom: 20px;
+    
+}
+.logo {
+    width: 40px;
+    height: 40px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+.lines{
+    display: flex;
+     align-items:center;
+     padding: 20px 0px;
+    
+}
+.channel {
+    margin-left: 20px;
+    
+}
+.color {
+    color:rgb(9, 125, 170);
+}
+/* third line */
+.boxtitle{
+    margin-bottom: 10px;
+    font-size: 20px;
+
+}
+.current {
+    opacity: 0.5;
+    margin-bottom: 10px ;
+}
+.number {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.day{
+    margin-bottom: 20px;
+}
+.green {
+    color: green;
+    
+}
+.divider {
+    height: 1px;
+    background-color: lightgrey;
+    margin: 40px 0px;
+}
+.fs {
+    font-size: 20px;
+}
+.last {
+    opacity: 0.5;
+}
+.viewscontainer {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0px;
+    
+}
+.mg {
+    margin-bottom: 15px;
+}
+.view {
+    opacity: 0.5;
+    margin-bottom: 30px;
+}
+.playlist {
+    display: flex;
+    padding: 5px 0px;
+    justify-content: space-between;
+
+}
+.overflowEllipsis{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    
+}
+
+

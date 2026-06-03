@@ -1,0 +1,182 @@
+html,body {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.maincontainer {
+    max-width: 1024px;
+    margin: 0 auto;
+
+}
+
+
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid lightgray;
+    background-color: lightcyan;
+    opacity: 0.8;
+
+
+
+
+}
+.logocontainer{
+    width: 50px;
+    height: 50px;
+}
+.logo {
+    width: 100%;
+
+    
+    
+
+}
+
+.titleheader {
+    display: block;
+
+    margin-bottom: 15px;
+    margin-top: auto;
+
+}
+.description {
+    margin-bottom: 20px;
+}
+.menuitem {
+    text-decoration: none;
+    color: inherit;
+    margin-left: 15px;
+
+}
+a:hover {
+    border-bottom-style: solid;
+    border-bottom-width: 2px;
+    border-bottom-color: red;
+}
+.menu-svg svg {
+  fill: black;
+  cursor: pointer;
+}
+.mobilemenuContainer {
+    display: none;
+}
+
+
+
+.container {
+    
+    width: 100%;
+    
+    
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+@media (max-width: 767px){
+    .menucontainer {
+        display: none;
+    }
+    .mobilemenuContainer {
+        display: block;
+    }
+    .left{
+        
+        width: 100%;
+        
+    }
+    .inner {
+        
+        width:90%;
+        margin: 0 auto;
+    }
+    .right {
+        
+        
+        width: 100%;
+        overflow: hidden;
+        text-align: center;
+    }
+    .rightimage {
+        margin-right: 0 50%;
+        
+    }
+}
+
+
+.inner {
+    
+}
+
+
+.left {
+   
+   
+    display: inline-block;
+    width: 50%;
+}
+
+
+
+
+
+.blockelement {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 35px;
+    width: 210px;
+    border-radius: 10px;
+    border: none;
+    background-color: lightgray;
+    outline: none;
+    padding-left: 15px;
+    padding-right: 15px;
+    
+}
+.color {
+    background-color: #0084ff;
+    border-radius: 24px;
+    font-size: 19px;
+    border: none;
+    color: white;
+    padding: 2px 20px 0;
+    display: block;
+    margin-top: 10px;
+    
+   
+}
+
+
+
+
+.right {
+   
+     display: inline-block;
+    width: 50%;
+
+
+}
+.inputspan {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.rightimage {
+    
+    width: 100%;
+}
+.footer {
+    text-align: center;
+}
+@media (max-width: 375px) {
+    .inner {
+        width: 95%;
+    }
+}

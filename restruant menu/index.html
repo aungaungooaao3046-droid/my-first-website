@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+    body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px.1fr));
+    grid: 20px;
+    padding: 20px;
+}
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow:  0 4px 10px rgba(0,0,0,0.15);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card-content {
+    padding: 15px;
+}
+.food-name {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.price {
+    color: #e63946;
+    font-weight: bold;
+    font-size: 18px;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: white;
+    margin-top: 20px;
+}
+</style>
+
+
+</head>
+<body>
+<header>
+    <h1>My Modern Restaurant Menu</h1>
+</header>
+<section class="menu">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1596560548464-f010549b84d7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8ZnJpZWQlMjByaWNlfGVufDB8fDB8fHww" alt="fried rice">
+        <div class="card-content">
+            <div class="food-name">Fried Rice</div>
+            <div class="price">3000 MMk</div>
+        </div>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Tm9vZGxlfGVufDB8fDB8fHww" alt="Noodle">
+        <div class="card-content">
+            <div class="food-name">Noodle</div>
+            <div class="price">2000 MMk</div>
+        </div>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGp1aWNlfGVufDB8fDB8fHww" alt="Juice">
+        <div class="card-content">
+            <div class="food-name">Juice</div>
+            <div class="price">1500 MMk</div>
+        </div>
+    </div>
+    <div class="card">
+        <img src="https://plus.unsplash.com/premium_photo-1661419883163-bb4df1c10109?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2hpY2tlbiUyMGZvb2R8ZW58MHx8MHx8fDA%3D" alt="Chicken food">
+        <div class="card-content">
+            <div class="food-name">Chicken food</div>
+            <div class="price">10000 MMk</div>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>Open Daily  | 9:00 AM -9:00 PM</p>
+</footer>
+    
+
+
+
+</body>
+</html>
